@@ -4,7 +4,7 @@ Lightweight, terminal-first surface for Antigravity agents
 
 **Package:** antigravity-cli  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://antigravity.google  
 **Type:** AI workflow assistant (Binary + glibc bootstrapper)  
 **License:** MIT

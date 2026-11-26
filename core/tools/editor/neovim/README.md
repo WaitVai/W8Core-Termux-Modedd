@@ -4,7 +4,7 @@ Fast, extensible code editor (modern Vim fork)
 
 **Package:** neovim  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://neovim.io  
 **Type:** Code editor (pkg)  
 **License:** Apache 2.0

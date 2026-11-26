@@ -4,7 +4,7 @@ Command-line translator powered by Google Translate
 
 **Package:** translate-shell  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/soimort/translate-shell  
 **Type:** Utility tool (pkg)  
 **License:** MIT

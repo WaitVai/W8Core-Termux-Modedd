@@ -4,7 +4,7 @@ Command-line coding assistant powered by Mistral's models
 
 **Package:** mistral-vibe  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/mistralai/mistral-vibe  
 **Type:** AI coding assistant (pip package)  
 **License:** MIT

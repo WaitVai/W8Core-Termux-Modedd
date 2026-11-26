@@ -4,7 +4,7 @@ Modern Neovim configuration with preconfigured plugins
 
 **Package:** nvchad (configuration)  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/DevCoreXOfficial/nvchad-termux  
 **Type:** Code editor configuration (git clone)  
 **License:** MIT

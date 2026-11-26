@@ -4,7 +4,7 @@ Convert HTML documents to plain text
 
 **Package:** html2text  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/grobian/html2text  
 **Type:** Utility tool (pkg)  
 **License:** GPL-2.0

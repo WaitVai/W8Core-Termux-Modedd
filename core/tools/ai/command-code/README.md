@@ -4,7 +4,7 @@ The coding agent that learns your coding taste.
 
 **Package:** command-code  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/CommandCodeAI/command-code
 **Type:** AI coding assistant (npm local package with wrapper)  
 **License:** MIT

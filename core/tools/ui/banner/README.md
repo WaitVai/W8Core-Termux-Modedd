@@ -4,7 +4,7 @@ Customize Termux with W8Core-Termux-Moded Banner
 
 **Package:** core-termux (banner config)  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Type:** Termux UI customization  
 **License:** MIT
 

@@ -4,7 +4,7 @@ Instant terminal sharing for pair programming
 
 **Package:** tmate  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://tmate.io  
 **Type:** Development tool (pkg)  
 **License:** Apache 2.0 / BSD 2-Clause

@@ -4,7 +4,7 @@ Minimal terminal coding harness — adapt Pi to your workflows
 
 **Package:** @earendil-works/pi-coding-agent  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/earendil-works/pi  
 **Type:** AI coding agent (npm global package)  
 **License:** MIT

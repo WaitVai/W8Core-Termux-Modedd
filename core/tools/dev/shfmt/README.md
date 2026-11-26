@@ -4,7 +4,7 @@ Shell script formatter with POSIX and Bash support
 
 **Package:** shfmt  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/mvdan/sh  
 **Type:** Development tool (pkg)  
 **License:** BSD 3-Clause

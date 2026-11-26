@@ -4,7 +4,7 @@ Persistent memory system for AI coding agents
 
 **Package:** engram  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/Gentleman-Programming/engram  
 **Type:** AI memory system (Go binary)  
 **License:** MIT

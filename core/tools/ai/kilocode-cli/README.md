@@ -4,7 +4,7 @@ The open source coding agent for building with AI in VS Code, JetBrains, or the 
 
 **Package:** kilocode-cli  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/Kilo-Org/kilocode  
 **Type:** AI coding agent (Binary + glibc bootstrapper)  
 **License:** MIT

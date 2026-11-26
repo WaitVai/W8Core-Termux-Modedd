@@ -43,7 +43,7 @@ check_for_updates() {
 
   # Verificar updates en background (no bloquear)
   (
-    local remote_version=$(curl -fsSL "https://raw.githubusercontent.com/W8SOJIB/W8Core-Termux-Moded/main/core/utils/env.sh" 2>/dev/null | grep "CORE_VERSION=" | cut -d'"' -f2)
+    local remote_version=$(curl -fsSL "https://raw.githubusercontent.com/WaitVai/W8Core-Termux-Moded/main/core/utils/env.sh" 2>/dev/null | grep "CORE_VERSION=" | cut -d'"' -f2)
     local local_version="$CORE_VERSION"
 
     if [[ -n "$remote_version" ]] && [[ "$remote_version" != "$local_version" ]]; then

@@ -4,7 +4,7 @@ Run open-source LLMs locally on Termux
 
 **Package:** ollama  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://ollama.com  
 **Type:** Local LLM runtime (pkg)  
 **License:** MIT

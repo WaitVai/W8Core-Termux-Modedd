@@ -4,7 +4,7 @@ Progressive Node.js framework for building efficient, reliable applications
 
 **Package:** @nestjs/cli  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://nestjs.com  
 **Type:** Node.js global module (npm)  
 **License:** MIT

@@ -4,7 +4,7 @@ Workflow automation tool for connecting services
 
 **Package:** n8n  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://n8n.io  
 **Type:** Automation tool (npm global package)  
 **License:** Sustainable Use License (fair-code)

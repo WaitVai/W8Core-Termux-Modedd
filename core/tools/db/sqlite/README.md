@@ -4,7 +4,7 @@ Self-contained, serverless, zero-configuration SQL database engine
 
 **Package:** sqlite  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://www.sqlite.org  
 **Type:** Database (pkg)  
 **License:** Public Domain

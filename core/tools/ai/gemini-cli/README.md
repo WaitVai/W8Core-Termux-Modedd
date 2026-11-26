@@ -4,7 +4,7 @@ Google's AI assistant with Gemini
 
 **Package:** @google/gemini-cli  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/google-gemini/gemini-cli  
 **Type:** AI CLI assistant (npm global package)  
 **License:** MIT

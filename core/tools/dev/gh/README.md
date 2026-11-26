@@ -4,7 +4,7 @@ Official GitHub command-line tool for managing repositories, PRs, and issues
 
 **Package:** gh  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://cli.github.com  
 **Type:** Development tool (pkg)  
 **License:** MIT

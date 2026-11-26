@@ -4,7 +4,7 @@ Recursive directory listing in a tree-like format
 
 **Package:** tree  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://oldmanprogrammer.net/source.php?dir=projects/tree  
 **Type:** Utility tool (pkg)  
 **License:** GPL-2.0

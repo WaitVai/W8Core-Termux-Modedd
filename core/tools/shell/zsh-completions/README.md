@@ -4,7 +4,7 @@ Additional ZSH completion definitions for various tools
 
 **Package:** zsh-completions  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/zsh-users/zsh-completions  
 **Type:** ZSH plugin (git clone)  
 **License:** BSD 3-Clause

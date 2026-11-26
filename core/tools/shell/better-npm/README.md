@@ -4,7 +4,7 @@ Better npm completion for ZSH
 
 **Package:** zsh-better-npm-completion  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/lukechilds/zsh-better-npm-completion  
 **Type:** ZSH plugin (git clone)  
 **License:** MIT

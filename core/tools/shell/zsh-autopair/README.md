@@ -4,7 +4,7 @@ Auto-close and delete matching parentheses and quotes
 
 **Package:** zsh-autopair  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/hlissner/zsh-autopair  
 **Type:** ZSH plugin (git clone)  
 **License:** MIT

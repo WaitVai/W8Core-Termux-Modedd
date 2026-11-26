@@ -4,7 +4,7 @@ Patched font with Nerd Font icons for Termux
 
 **Package:** core-termux-assets (font)  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/ryanoasis/nerd-fonts  
 **Type:** Termux UI customization  
 **License:** MIT

@@ -4,7 +4,7 @@ Image manipulation and conversion suite
 
 **Package:** imagemagick  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://imagemagick.org  
 **Type:** Graphics tool (pkg)  
 **License:** ImageMagick License

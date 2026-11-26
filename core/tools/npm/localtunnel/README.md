@@ -4,7 +4,7 @@ Expose localhost to the internet securely
 
 **Package:** localtunnel  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/localtunnel/localtunnel  
 **Type:** Node.js global module (npm)  
 **License:** MIT

@@ -4,7 +4,7 @@ General-purpose command-line fuzzy finder
 
 **Package:** fzf  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/junegunn/fzf  
 **Type:** Development tool (pkg)  
 **License:** MIT

@@ -4,7 +4,7 @@ Anthropic's CLI tool with Claude AI
 
 **Package:** claude-code  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/anthropics/claude-code  
 **Type:** AI coding assistant (Binary + glibc bootstrapper)  
 **License:** MIT

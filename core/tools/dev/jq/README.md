@@ -4,7 +4,7 @@ Lightweight and flexible command-line JSON processor
 
 **Package:** jq  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://jqlang.org  
 **Type:** Development tool (pkg)  
 **License:** MIT

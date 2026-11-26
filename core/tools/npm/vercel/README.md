@@ -4,7 +4,7 @@ Deploy frontend applications and serverless functions
 
 **Package:** vercel  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://vercel.com/docs/cli  
 **Type:** Node.js global module (npm)  
 **License:** Apache 2.0

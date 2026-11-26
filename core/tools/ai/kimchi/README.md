@@ -4,7 +4,7 @@ Terminal coding agent powered by Kimchi's multi-model orchestration
 
 **Package:** kimchi
 **Author:** DevCoreX
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded
 **Official:** https://github.com/getkimchi/kimchi
 **Type:** AI coding agent (Binary + glibc bootstrapper)
 **License:** MIT

@@ -4,7 +4,7 @@ Up-to-date documentation for AI coding agents
 
 **Package:** ctx7 (npm global package)  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/upstash/context7  
 **Type:** AI documentation provider (MCP server)  
 **License:** MIT

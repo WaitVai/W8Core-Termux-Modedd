@@ -4,7 +4,7 @@ Kimi Code CLI — The Starting Point for Next-Gen Agents
 
 **Package:** @moonshot-ai/kimi-code
 **Author:** DevCoreX
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded
 **Official:** https://github.com/MoonshotAI/kimi-code 
 **Type:** AI CLI tool (npm global package)
 **License:** MIT

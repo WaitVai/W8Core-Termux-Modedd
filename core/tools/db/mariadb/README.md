@@ -4,7 +4,7 @@ Community-developed fork of MySQL relational database
 
 **Package:** mariadb  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://mariadb.org  
 **Type:** Database (pkg)  
 **License:** GPL-2.0

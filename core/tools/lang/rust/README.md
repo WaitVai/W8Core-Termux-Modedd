@@ -4,7 +4,7 @@ Systems programming language with memory safety guarantees
 
 **Package:** rust  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://www.rust-lang.org  
 **Type:** Language (pkg)  
 **License:** MIT / Apache 2.0

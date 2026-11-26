@@ -4,7 +4,7 @@ Typed superset of JavaScript that compiles to plain JavaScript
 
 **Package:** typescript  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://www.typescriptlang.org  
 **Type:** Node.js global module (npm)  
 **License:** Apache 2.0

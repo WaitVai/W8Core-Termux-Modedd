@@ -3,7 +3,7 @@ The self-improving AI agent built by Nous Research
 
 **Package:** hermes-agent
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/nousresearch/hermes-agent  
 **Type:** The agent that grows with you
 **License:** MIT

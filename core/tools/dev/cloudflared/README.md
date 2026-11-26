@@ -4,7 +4,7 @@ Cloudflare Tunnel client for secure connections
 
 **Package:** cloudflared  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://developers.cloudflare.com/cloudflare-one/connections/connect-networks  
 **Type:** Networking tool (pkg)  
 **License:** Apache 2.0 / Cloudflare License

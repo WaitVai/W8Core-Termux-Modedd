@@ -4,7 +4,7 @@ Alibaba's AI coding assistant
 
 **Package:** @qwen-code/qwen-code  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/QwenLM/qwen-code  
 **Type:** AI coding assistant (npm global package)  
 **License:** MIT

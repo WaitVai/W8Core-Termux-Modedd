@@ -4,7 +4,7 @@ Chroot alternative for user-space sandboxing
 
 **Package:** proot  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://proot-me.github.io  
 **Type:** System tool (pkg)  
 **License:** GPL-2.0

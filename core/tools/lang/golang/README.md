@@ -4,7 +4,7 @@ Statically typed, compiled programming language by Google
 
 **Package:** golang  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://go.dev  
 **Type:** Language (pkg)  
 **License:** BSD 3-Clause

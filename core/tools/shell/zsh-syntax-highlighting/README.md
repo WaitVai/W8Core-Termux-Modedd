@@ -4,7 +4,7 @@ Real-time syntax highlighting for ZSH commands
 
 **Package:** zsh-syntax-highlighting  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/zsh-users/zsh-syntax-highlighting  
 **Type:** ZSH plugin (git clone)  
 **License:** BSD 3-Clause

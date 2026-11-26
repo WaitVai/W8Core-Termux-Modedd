@@ -4,7 +4,7 @@ Fish-like autosuggestions for ZSH
 
 **Package:** zsh-autosuggestions  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/zsh-users/zsh-autosuggestions  
 **Type:** ZSH plugin (git clone)  
 **License:** MIT

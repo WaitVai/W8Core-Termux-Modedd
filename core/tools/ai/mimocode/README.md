@@ -4,7 +4,7 @@ Xiaomi's AI coding agent — fast, local, and open-source
 
 **Package:** mimocode  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/XiaomiMiMo/MiMo-Code  
 **Type:** AI coding agent (Binary + glibc bootstrapper)  
 **License:** MIT

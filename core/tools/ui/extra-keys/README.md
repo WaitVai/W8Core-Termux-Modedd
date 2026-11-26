@@ -4,7 +4,7 @@ Additional keyboard rows for Termux with navigation keys
 
 **Package:** core-termux (extra-keys config)  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Type:** Termux UI customization  
 **License:** MIT
 

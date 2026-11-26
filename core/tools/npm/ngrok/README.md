@@ -4,7 +4,7 @@ Secure tunnel to expose local servers to the internet
 
 **Package:** ngrok  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://ngrok.com  
 **Type:** Node.js global module (npm)  
 **License:** Apache 2.0 (ngrok itself has proprietary components)

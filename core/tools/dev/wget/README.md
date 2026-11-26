@@ -4,7 +4,7 @@ Network downloader for retrieving files from the web
 
 **Package:** wget  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://www.gnu.org/software/wget  
 **Type:** Development tool (pkg)  
 **License:** GPL-3.0

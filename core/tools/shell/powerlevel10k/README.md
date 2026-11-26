@@ -4,7 +4,7 @@ Modern and fast ZSH theme with customizable prompts
 
 **Package:** powerlevel10k  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/romkatv/powerlevel10k  
 **Type:** ZSH plugin (git clone)  
 **License:** MIT

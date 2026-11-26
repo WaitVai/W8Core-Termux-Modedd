@@ -4,7 +4,7 @@ JavaScript runtime environment (Long Term Support version)
 
 **Package:** nodejs-lts  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://nodejs.org  
 **Type:** Language runtime (pkg)  
 **License:** MIT

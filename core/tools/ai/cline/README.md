@@ -4,7 +4,7 @@ Autonomous coding agent CLI — capable of creating/editing files, running comma
 
 **Package:** cline  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/cline/cline  
 **Type:** AI coding agent CLI (Node.js / npm)  
 **License:** Apache-2.0

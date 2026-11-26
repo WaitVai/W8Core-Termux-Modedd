@@ -4,7 +4,7 @@ Provider-agnostic AI code review on every commit
 
 **Package:** gga  
 **Author:** Gentleman-Programming  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/Gentleman-Programming/gentleman-guardian-angel  
 **Termux fork:** https://github.com/DevCoreXOfficial/gga-termux  
 **Type:** AI code review CLI (Pure Bash)  

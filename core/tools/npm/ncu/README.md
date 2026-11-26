@@ -4,7 +4,7 @@ Find and update outdated npm dependencies
 
 **Package:** npm-check-updates  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/raineorshine/npm-check-updates  
 **Type:** Node.js global module (npm)  
 **License:** Apache 2.0

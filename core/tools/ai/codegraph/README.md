@@ -4,7 +4,7 @@ Analyzes your codebase structure and dependencies to improve navigation
 
 **Package:** codegraph  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/colbymchenry/codegraph  
 **Type:** Code analysis tool (Binary)  
 **License:** MIT

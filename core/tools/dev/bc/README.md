@@ -4,7 +4,7 @@ Arbitrary precision calculator language
 
 **Package:** bc  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://www.gnu.org/software/bc  
 **Type:** Utility tool (pkg)  
 **License:** GPL-3.0

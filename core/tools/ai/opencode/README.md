@@ -4,7 +4,7 @@ Open-source agent that helps you write code in your terminal
 
 **Package:** opencode  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/anomalyco/opencode  
 **Type:** AI coding agent (Binary + glibc bootstrapper)  
 **License:** MIT

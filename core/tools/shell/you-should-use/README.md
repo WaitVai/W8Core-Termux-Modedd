@@ -4,7 +4,7 @@ Suggests alternative commands when you use outdated ones
 
 **Package:** zsh-you-should-use  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/MichaelAquilina/zsh-you-should-use  
 **Type:** ZSH plugin (git clone)  
 **License:** GPL-3.0

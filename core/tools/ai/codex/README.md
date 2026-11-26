@@ -4,7 +4,7 @@ Codex CLI is a coding agent from OpenAI that runs locally on your computer
 
 **Package:** codex  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/openai/codex
 **Type:** AI coding assistant (npm global package)
 **License:** MIT

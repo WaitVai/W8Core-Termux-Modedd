@@ -4,7 +4,7 @@ Markdown live-preview server
 
 **Package:** markserv  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/nice-registry/markserv  
 **Type:** Node.js global module (npm)  
 **License:** MIT

@@ -4,7 +4,7 @@ LLVM C/C++ compiler for systems programming
 
 **Package:** clang  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://clang.llvm.org  
 **Type:** Language compiler (pkg)  
 **License:** Apache 2.0 with LLVM Exceptions

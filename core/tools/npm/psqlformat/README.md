@@ -4,7 +4,7 @@ PostgreSQL query formatter
 
 **Package:** psqlformat  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://github.com/long2ice/psqlformat  
 **Type:** Node.js global module (npm)  
 **License:** MIT

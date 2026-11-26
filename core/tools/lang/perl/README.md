@@ -4,7 +4,7 @@ Highly capable, feature-rich programming language
 
 **Package:** perl  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://www.perl.org  
 **Type:** Language (pkg)  
 **License:** Artistic License 2.0 / GPL

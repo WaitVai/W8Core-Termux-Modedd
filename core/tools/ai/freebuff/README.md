@@ -4,7 +4,7 @@ A 100% free coding agent, right from your terminal
 
 **Package:** freebuff  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://freebuff.com
 **Releases:** https://github.com/CodebuffAI/codebuff
 **Type:** AI coding agent (Binary + glibc bootstrapper)  

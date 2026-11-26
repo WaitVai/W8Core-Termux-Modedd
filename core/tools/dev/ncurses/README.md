@@ -4,7 +4,7 @@ Terminal UI manipulation utilities
 
 **Package:** ncurses-utils  
 **Author:** DevCoreX  
-**Repository:** https://github.com/W8SOJIB/W8Core-Termux-Moded  
+**Repository:** https://github.com/WaitVai/W8Core-Termux-Moded  
 **Official:** https://invisible-island.net/ncurses  
 **Type:** System tool (pkg)  
 **License:** MIT
